@@ -1,0 +1,659 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    /* Colors */
+    --color-green-1: #73ca26;
+    --color-green-2: #5ea41f;
+    --color-dark-blue: #3a485b;
+    --color-dark-blue-1: #4b5b72;
+    --color-dark-blue-2: #222a35;
+    --color-blue-1: #0469da;
+    --color-blue-2: #0457b4;
+    --color-bg-light: whitesmoke;
+    --color-orange: #f5a033;
+    --color-blue: #3eaee0;
+
+}
+
+body {
+    background-color: var(--color-bg-light);
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+* {
+    outline: none;
+}
+
+
+/* Colors setting */
+
+.bg-light {
+    background-color: var(--color-bg-light);
+}
+
+.bg-dark-blue-2 {
+    background-color: var(--color-dark-blue-2);
+}
+
+.text-dark-blue-2 {
+    color: var(--color-dark-blue-2);
+}
+
+.bg-dark-blue-2 {
+    background-color: var(--color-dark-blue-2);
+}
+
+.text-dark-blue-2 {
+    color: var(--color-dark-blue-2);
+}
+
+.bg-green-1 {
+    background-color: var(--color-green-1);;
+}
+
+.text-green-1 {
+    color: var(--color-green-1);
+}
+
+.bg-green-2 {
+    background-color: var(--color-green-2);;
+}
+
+.text-green-2 {
+    color: var(--color-green-2);
+}
+
+.bg-orange {
+    background-color: var(--color-orange);
+}
+
+.text-orange {
+    color: var(--color-orange);
+}
+
+.bg-blue {
+    background-color: var(--color-blue);
+}
+
+.text-blue {
+    color: var(--color-blue);
+}
+
+
+/* Links */
+.navbar-logo {
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 1.5em;
+}
+
+.navbar-brand:hover {
+    color: var(--color-green-2);
+}
+
+.footer-link {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Navbar */
+.navbar {
+    justify-content: space-between;
+    background-color: white;
+}
+
+.navbar-logo-img {
+    width: 150px;
+}
+
+.navbar input[type=checkbox] {
+    /* display: none; */
+}
+
+.menu {
+    /* display: none; */
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--color-dark-blue-2);
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 100vh;
+    opacity: 0%;
+    /* overflow: hidden; */
+    transition-property: opacity;
+    transition-duration: .3s;
+}
+
+.menu-item {
+    font-weight: bold;
+    text-decoration: none;
+    padding: .6em;
+    width: 70%;
+    text-align: center;
+}
+
+.menu-item:not(:last-child) {
+    margin: 0 6px;
+}
+
+.menu-item:hover {
+    /* border-bottom: 2px solid var(--color-orange); */
+    background-color: var(--color-dark-blue);
+}
+
+.menu-btn {
+    font-weight: bolder;
+    font-size: 1.3em;
+    color: var(--color-blue);
+    cursor: pointer;
+}
+
+.menu-btn.close-menu {
+    color: var(--color-orange);
+    cursor: pointer;
+    display: none;
+}
+
+.dropdown-list {
+    height: 0;
+    font-size: .8em;
+    overflow: hidden;
+    list-style: none;
+    display: flex;
+    gap: 5%;
+    padding: 10px 0 0 0;
+    flex-direction: column;
+    transition-property: height;
+    transition-duration: .3s;
+}
+
+.dd-item {
+    padding: .3em;
+}
+
+.dd-item:hover {
+    background-color: var(--color-dark-blue-1);
+}
+
+.navbar .open-menu:hover ~ 
+.menu {
+    opacity: 100%;
+
+    ~ .close-menu {
+        z-index: 999;
+        display: block;
+    }
+} 
+
+
+
+.dropdown:hover > .dropdown-list {
+    height: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+/* Footer */
+
+#footer {
+    padding: 1.9em 0;
+}
+
+
+/* All pages */
+
+.get-started {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8em 0;
+
+    .card-title {
+        text-align: center;
+    }
+
+    .text-paragraph {
+        text-align: center;
+    }
+}
+
+.text-paragraph {
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+
+
+.contact-wide-btn {
+    /* background-color: var(--color-dark-blue-2); */
+    font-weight: bolder;
+    font-size: 1.2em;
+    border-radius: 4px;
+    border: none;
+    width: 60%;
+    padding: 5px;
+    color: white;
+}
+
+.contact-wide-btn > * {
+    text-decoration: none;
+    color: white;
+}
+
+.more-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0 5px 0;
+}
+
+.more-section > * {
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+
+/* home page */
+
+.blog-card {
+    cursor: pointer;
+}
+
+.blog-card:hover {
+    transform: scale(1, 1);
+}
+
+/* top */
+
+.top {
+    background: url('file:///C:/xampp/htdocs/elwingomo.com/components/images/wide/elwin-gomo.png');
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.text-wide-1 {
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* sections */
+
+#top, #univers,  #about, #services #blog {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#about {
+    .about-card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .descriptive-text {
+        width: 50%;
+        font-size: 1.2em;
+        color: white;
+    }
+
+    .about-photo {
+        width: 400px;
+        border-radius: 10px;
+    }
+}
+
+@media (max-width:767px) {
+    #about {
+        .about-card {
+            flex-direction: column-reverse;
+            gap: 1em;
+        }
+        .descriptive-text {
+            width: unset;
+            font-size: .9rem;
+        }
+        .about-photo {
+            width: 100%;
+        }
+    }
+}
+
+#univers {
+    padding: 3rem;
+}
+
+.card-header {
+    margin: 0 0 15px 0;
+}
+
+
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu+Mono&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.univers {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: whitesmoke;
+    /* font-family: "Ubuntu Mono", monospace; */
+    font-weight: 400;
+}
+
+.container-univers {
+    padding: 2em 0 0 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    gap: 50px;
+
+    > div {
+        flex: 0 0 200px;
+        border-radius: 0.5rem;
+        transition: 0.5s ease-in-out;
+        cursor: pointer;
+        box-shadow: 1px 5px 15px --color-blue;
+        position: relative;
+        overflow: hidden;
+
+        &:nth-of-type(1) {
+            /* background: url("https://images.pexels.com/photos/1845208/pexels-photo-1845208.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260") */
+            background: url("http://localhost/elwingomo.com/components/images/wide/elwin-gomo.png")
+            no-repeat 50% / cover;
+        }
+        &:nth-of-type(2) {
+            /* background: url("https://images.pexels.com/photos/1468379/pexels-photo-1468379.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260") */
+            background: url("http://localhost/elwingomo.com/components/images/wide/elwin-gomo.png")
+            no-repeat 50% / cover;
+        }
+        &:nth-of-type(3) {
+            /* background: url("https://images.pexels.com/photos/247322/pexels-photo-247322.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260") */
+            background: url("http://localhost/elwingomo.com/components/images/wide/elwin-gomo.png")
+            no-repeat 50% / cover;
+        }
+
+        .content {
+            font-size: 1.5rem;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            opacity: 0;
+            flex-direction: column;
+            height: 100%;
+            justify-content: flex-end;
+            background: rgb(2, 2, 46);
+            background: linear-gradient(
+                0deg,
+                rgba(2, 2, 46, 0.6755077030812324) 0%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            transform: translatey(100%);
+            transition: opacity 0.5s ease-in-out, transform 0.5s 0.2s;
+            visibility: hidden;
+
+            span {
+                display: block;
+                margin-top: 5px;
+                font-size: 1.2rem;
+            }
+        }
+
+        &:hover {
+            flex: 0 0 500px;
+            box-shadow: 1px 3px 15px var(--color-orange);
+            transform: translatey(-30px);
+        }
+
+        &:hover .content {
+            opacity: 1;
+            transform: translatey(0%);
+            visibility: visible;
+        }
+    }
+}
+
+@media (max-width:767px) {
+    .univers {
+        min-height: 100vh;
+    }
+    .container-univers {
+        min-height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 550px;
+        gap: 50px;
+    
+        > div {
+        flex: 0 0 100px;
+        border-radius: 0.5rem;
+        transition: 0.5s ease-in-out;
+        cursor: pointer;
+        box-shadow: 1px 5px 15px --color-blue;
+        position: relative;
+        overflow: hidden;
+    
+        &:nth-of-type(1) {
+            /* background: url("https://images.pexels.com/photos/1845208/pexels-photo-1845208.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260") */
+            background: url("http://localhost/elwingomo.com/components/images/wide/elwin-gomo.png")
+            no-repeat 50% / cover;
+        }
+        &:nth-of-type(2) {
+            /* background: url("https://images.pexels.com/photos/1468379/pexels-photo-1468379.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260") */
+            background: url("http://localhost/elwingomo.com/components/images/wide/elwin-gomo.png")
+            no-repeat 50% / cover;
+        }
+        &:nth-of-type(3) {
+            /* background: url("https://images.pexels.com/photos/247322/pexels-photo-247322.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260") */
+            background: url("http://localhost/elwingomo.com/components/images/wide/elwin-gomo.png")
+            no-repeat 50% / cover;
+        }
+    
+        .content {
+            font-size: 1.5rem;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            opacity: 0;
+            flex-direction: column;
+            height: 100%;
+            justify-content: flex-end;
+            background: rgb(2, 2, 46);
+            background: linear-gradient(
+            0deg,
+            rgba(2, 2, 46, 0.6755077030812324) 0%,
+            rgba(255, 255, 255, 0) 100%
+            );
+            transform: translatey(100%);
+            transition: opacity 0.5s ease-in-out, transform 0.5s 0.2s;
+            visibility: hidden;
+    
+            span {
+            display: block;
+            margin-top: 5px;
+            font-size: 1.2rem;
+            }
+        }
+    
+        &:hover {
+            flex: 0 0 200px;
+            box-shadow: 1px 3px 15px var(--color-orange);
+            transform: translatey(-30px);
+        }
+    
+        &:hover .content {
+            opacity: 1;
+            transform: translatey(0%);
+            visibility: visible;
+        }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+/* Contacts */
+
+.contact-main {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2em;
+    gap: 30px;
+
+    .formular, .informations {
+        padding: 0 20px;
+        width: 50%;
+        /* border: 1px solid black; */
+    }
+}
+
+.formular {
+    padding: 0 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.text-input {
+    border: none;
+    margin: 10px 0;
+    padding: 8px 8px;
+    border-radius: 5px 5px 0 0;
+    border-bottom: 2px solid var(--color-blue);
+}
+
+input[type=submit] {
+    background-color: var(--color-blue);
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+}
+
+textarea {
+    border: none;
+    margin: 10px 0;
+    padding: 4px 8px;
+    border-radius: 5px 5px 0 0;
+    border-bottom: 2px solid var(--color-blue);
+}
+
+.text-input:hover, textarea:hover {
+    border-bottom: 2px solid var(--color-orange);
+}
+
+.info-blocs {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.info-bloc {
+    background-color: #ddd;
+    width: 50%;
+    border-radius: 5px;
+    padding: 100px 20px 20px 20px;
+    align-items: left;
+    justify-content: bottom;
+    text-decoration: none;
+    color: var(--color-dark-blue-2);
+}
+
+.google-map {
+    margin: 10px 0 0 0;
+
+    > .gg-map {
+        height: 72.5vh;
+        box-sizing: border-box;
+        border-radius: 5px;
+    }
+}
+
+@media (max-width:767px) {
+    .contact-main {
+        flex-direction: column-reverse;
+        gap: 30px;
+
+        .formular, .informations {
+            width: unset;
+        }
+
+        .info-bloc {
+            padding: 200px 0 0 0;
+        }
+    }
+}
+
+@media (max-width:500px) {
+    .info-blocs {
+        flex-direction: column;
+
+        .info-bloc {
+            padding: 80px 10px 10px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: left;
+            justify-content: bottom;
+            width: 100%;
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
